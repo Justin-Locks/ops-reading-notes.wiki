@@ -20,4 +20,4 @@ ou used cd / to switch to the root directory. In fact any path that starts with 
 
 Explain what Linux is, using anything except English.
 ## Anwser: 
-- the strings of code to used to update and load software to the lab pc.
+- las cadenas de código que se utilizan para actualizar y cargar el software en la computadora de laboratorio.
